@@ -21,4 +21,4 @@ Crypto Price Analyzer is a simple Python application that fetches real-time cryp
 
 1. Clone the repository:
 ```bash
-git clone <repo-url>
+git clone https://github.com/Necroempath/CryptoPriceAnalyzer.git
